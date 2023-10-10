@@ -1,1 +1,1 @@
-![pgq logo](https://github.com/dataddo/pgq/blob/main/logo.png | width=350)
+![pgq logo](https://github.com/dataddo/pgq/blob/main/logo.png | width=350px)
