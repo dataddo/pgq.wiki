@@ -1,1 +1,1 @@
-![pgq logo](https://github.com/dataddo/pgq/blob/main/logo.png|width=350px)
+<img src='https://github.com/dataddo/pgq/blob/main/logo.png' width='350'>
